@@ -3,12 +3,62 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <meta name="theme-color" content="#f4f7fb">
+    <title>Sign in | ExamPortal</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div id="login">
+    <main class="page-shell">
+        <section class="login-card" aria-labelledby="page-title">
+            <a class="brand" href="#" aria-label="ExamPortal home">
+                <span class="brand-mark" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none">
+                        <path d="M5 4.75A2.75 2.75 0 0 1 7.75 2H20v17H7.75A2.75 2.75 0 0 0 5 21.75v-17Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+                        <path d="M5 5v16.75A2.75 2.75 0 0 1 7.75 19H20M9 7h7M9 11h7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                    </svg>
+                </span>
+                <span>Exam<span class="brand-accent">Portal</span></span>
+            </a>
 
-    </div>
-    <script></script>
+            <div class="intro">
+                <p class="eyebrow">YOUR EXAM, YOUR NEXT STEP</p>
+                <h1 id="page-title">Welcome back</h1>
+                <p class="subtitle">Sign in with your candidate details to continue to your exam portal.</p>
+            </div>
+
+            <form id="login" class="login-form">
+                <div class="field">
+                    <label for="candidate-name">Full name</label>
+                    <input id="candidate-name" name="candidateName" type="text" placeholder="Enter your full name" autocomplete="name" required>
+                </div>
+
+                <div class="field">
+                    <label for="candidate-id">Candidate ID</label>
+                    <input id="candidate-id" name="candidateId" type="text" placeholder="e.g. EXM-2026-0142" autocomplete="username" required>
+                </div>
+
+                <div class="field">
+                    <label for="date-of-birth">Date of birth</label>
+                    <input id="date-of-birth" name="dateOfBirth" type="date" autocomplete="bday" required>
+                </div>
+
+                <button class="submit-button" type="submit">
+                    Continue to portal
+                    <span aria-hidden="true">→</span>
+                </button>
+                <p id="form-message" class="form-message" role="status" aria-live="polite"></p>
+            </form>
+
+            <p class="security-note">
+                <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                    <path d="M10 2.5 3.75 5v4.1c0 3.9 2.65 7.45 6.25 8.4 3.6-.95 6.25-4.5 6.25-8.4V5L10 2.5Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+                    <path d="m7.5 9.75 1.65 1.65 3.6-3.65" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                Your candidate details are kept private.
+            </p>
+        </section>
+        <footer class="page-footer">© 2026 ExamPortal <span aria-hidden="true">·</span> Exam access made simple</footer>
+    </main>
+    <script src="login.js"></script>
 </body>
 </html>
