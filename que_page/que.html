@@ -11,8 +11,8 @@
     <main class="exam-shell">
         <header class="exam-header">
             <div>
-                <p class="eyebrow">JavaScript practice</p>
-                <h1>Objects quiz</h1>
+                <p class="eyebrow">JavaScript basics</p>
+                <h1>Beginner quiz</h1>
                 <p class="subtitle">10 randomly selected questions</p>
             </div>
             <div class="timer-card" aria-label="Time remaining">
@@ -31,12 +31,8 @@
                 <div id="progress-bar" class="progress-bar"></div>
             </div>
 
-            <div class="question-section">
+            <div id="question-section" class="question-section">
                 <p class="question-label">Your question</p>
-                <h2 id="question-text"></h2>
-                <p class="answer-label">Choose the correct code</p>
-                <div id="options-list" class="options-list" role="radiogroup"
-                    aria-label="Answer choices"></div>
             </div>
 
             <div class="quiz-actions">
@@ -55,6 +51,7 @@
             <p id="result-message"></p>
         </section>
     </main>
+    <script src="question-component.js"></script>
     <script src="que.js"></script>
 </body>
 </html>
