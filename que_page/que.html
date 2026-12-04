@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f5f7fb">
+    <title>JavaScript Objects Quiz</title>
+    <link rel="stylesheet" href="que.css">
+</head>
+<body>
+    <main class="exam-shell">
+        <header class="exam-header">
+            <div>
+                <p class="eyebrow">JavaScript practice</p>
+                <h1>Objects quiz</h1>
+                <p class="subtitle">10 randomly selected questions</p>
+            </div>
+            <div class="timer-card" aria-label="Time remaining">
+                <span class="timer-label">Time remaining</span>
+                <span id="timer" class="timer" role="timer" aria-live="polite">10:00</span>
+            </div>
+        </header>
+
+        <section id="quiz-content" class="quiz-card" aria-labelledby="question-text">
+            <div class="progress-row">
+                <span id="question-count">Question 1 of 10</span>
+                <span id="answered-count">0 answered</span>
+            </div>
+            <div class="progress-track" role="progressbar" aria-label="Question progress"
+                aria-valuemin="0" aria-valuemax="10" aria-valuenow="1">
+                <div id="progress-bar" class="progress-bar"></div>
+            </div>
+
+            <div class="question-section">
+                <p class="question-label">Your question</p>
+                <h2 id="question-text"></h2>
+                <p class="answer-label">Choose the correct code</p>
+                <div id="options-list" class="options-list" role="radiogroup"
+                    aria-label="Answer choices"></div>
+            </div>
+
+            <div class="quiz-actions">
+                <button id="previous-button" class="button button-secondary" type="button">Previous</button>
+                <div class="action-group">
+                    <button id="next-button" class="button button-primary" type="button">Next</button>
+                    <button id="submit-button" class="button button-submit" type="button">Submit quiz</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="result-panel" class="quiz-card result-panel" aria-live="polite" hidden>
+            <div class="result-icon" aria-hidden="true">✓</div>
+            <p class="eyebrow">Quiz complete</p>
+            <h2 id="result-title">Your answers are submitted</h2>
+            <p id="result-message"></p>
+        </section>
+    </main>
+    <script src="que.js"></script>
+</body>
+</html>
